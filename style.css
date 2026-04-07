@@ -1,0 +1,59 @@
+body {
+	background: linear-gradient(#a2d2ff,#efb0c9);
+	background-size: cover;
+	text-align: center;
+    background-repeat: no-repeat;
+}
+.header {
+padding: 20px;
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+img {
+	width: 200px;
+	height: 200px;
+}
+.box {
+border: 6px solid white;
+height: 400px;
+width: 400px;
+background-image: url(gift-cover\ 2.avif);
+margin:auto;
+background-size: cover;
+}
+
+h1{
+	background-color: pink;
+	color: white;
+}
+h2 {
+background-color: #efb0c9;
+color: white;
+}
+.header p {
+	background-color: pink;
+	color: white;
+}
+ img {
+	border: 6px solid pink;
+	border-radius: 50%;
+}
+.gif1:hover {
+	background-image: url(gi1.webp);
+}
+.gif2:hover  {
+background-image: url(gi2.webp);
+}
+.gif3:hover {
+	background-image: url(gi3.webp);
+}
+.gif4:hover{
+background-image: url(gi4.webp);
+}
+h3 {
+	color: white;
+}
+.section p {
+	color: white;
+}
